@@ -1,0 +1,19 @@
+{
+  "name": "The Witch History",
+  "description": "educational purpose website.",
+  "version": "2.0.0",
+  "main": "main.py",
+  "scripts": {
+    "start": "python main.py"
+  },
+  "keywords": [
+    "witchcraft",
+    "gothic",
+    "southern-goth",
+    "occult",
+    "folklore",
+    "magic"
+  ],
+  "author": "Mery C.E",
+  "license": "MIT"
+    }
